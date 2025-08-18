@@ -2,6 +2,7 @@
 using EternaMvc.Models.PortfolioModels;
 using EternaMvc.ViewModels;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 
 namespace EternaMvc.Controllers
 {
@@ -18,22 +19,25 @@ namespace EternaMvc.Controllers
 
         public IActionResult Index()
         {
-            List<Portfolio> portfolios = _context.Portfolios.ToList();
+            List<Portfolio> portfolios = _context.Portfolios
+                .Include(p => p.CategoryPortfolios)
+                    .ThenInclude(cp => cp.Category)
+                .ToList();
 
-            List<Category> categories = _context.Categories.ToList();
+            List<Category> categories = _context.Categories.Include(x => x.CategoryPortfolios).ToList();
 
             PortfolioVM portfolioVM = new PortfolioVM()
             {
                 Categories = categories,
-                Portfolios = portfolios
+                Portfolios = portfolios,
             };
-            return View(portfolios);
+            return View(portfolioVM);
         }
 
-        public IActionResult Detail()
+        public IActionResult Detail(int Id)
         {
-
-            return View();
+            Portfolio portfolio = _context.Portfolios.SingleOrDefault(p => p.Id == Id);
+            return View(portfolio);
         }
     }
 }

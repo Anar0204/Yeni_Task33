@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EternaMvc")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c707b0419b80bd6d7a1463b3f79a4e8e18549185")]
 [assembly: System.Reflection.AssemblyProductAttribute("EternaMvc")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EternaMvc")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -165,3 +165,4 @@ C:\Users\Asus\Desktop\EternaMvc\EternaMvc\obj\Debug\net8.0\refint\EternaMvc.dll
 C:\Users\Asus\Desktop\EternaMvc\EternaMvc\obj\Debug\net8.0\EternaMvc.pdb
 C:\Users\Asus\Desktop\EternaMvc\EternaMvc\obj\Debug\net8.0\EternaMvc.genruntimeconfig.cache
 C:\Users\Asus\Desktop\EternaMvc\EternaMvc\obj\Debug\net8.0\ref\EternaMvc.dll
+C:\Users\Asus\Desktop\EternaMvc\EternaMvc\obj\Debug\net8.0\EternaMvc.sourcelink.json

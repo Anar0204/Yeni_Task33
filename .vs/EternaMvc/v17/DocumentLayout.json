@@ -3,52 +3,44 @@
   "WorkspaceRootPath": "C:\\Users\\Asus\\Desktop\\EternaMvc\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|c:\\users\\asus\\desktop\\eternamvc\\eternamvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|solutionrelative:eternamvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|c:\\users\\asus\\desktop\\eternamvc\\eternamvc\\views\\portfolio\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|solutionrelative:eternamvc\\views\\portfolio\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|c:\\users\\asus\\desktop\\eternamvc\\eternamvc\\views\\portfolio\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|solutionrelative:eternamvc\\views\\portfolio\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|c:\\users\\asus\\desktop\\eternamvc\\eternamvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|solutionrelative:eternamvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|c:\\users\\asus\\desktop\\eternamvc\\eternamvc\\viewmodels\\portfoliovm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|solutionrelative:eternamvc\\viewmodels\\portfoliovm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|c:\\users\\asus\\desktop\\eternamvc\\eternamvc\\controllers\\portfoliocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|solutionrelative:eternamvc\\controllers\\portfoliocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|c:\\users\\asus\\desktop\\eternamvc\\eternamvc\\viewmodels\\portfoliovm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|solutionrelative:eternamvc\\viewmodels\\portfoliovm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|c:\\users\\asus\\desktop\\eternamvc\\eternamvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|solutionrelative:eternamvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|c:\\users\\asus\\desktop\\eternamvc\\eternamvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|solutionrelative:eternamvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|c:\\users\\asus\\desktop\\eternamvc\\eternamvc\\appdbcontext\\eternadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|solutionrelative:eternamvc\\appdbcontext\\eternadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|c:\\users\\asus\\desktop\\eternamvc\\eternamvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|solutionrelative:eternamvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|c:\\users\\asus\\desktop\\eternamvc\\eternamvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|solutionrelative:eternamvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|c:\\users\\asus\\desktop\\eternamvc\\eternamvc\\appdbcontext\\eternadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|solutionrelative:eternamvc\\appdbcontext\\eternadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|c:\\users\\asus\\desktop\\eternamvc\\eternamvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|solutionrelative:eternamvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Migrations\\20250817222759_initial2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EternaMvc\\Migrations\\20250817222759_initial2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Migrations\\20250817222707_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EternaMvc\\Migrations\\20250817222707_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|c:\\users\\asus\\desktop\\eternamvc\\eternamvc\\models\\portfoliomodels\\portfolio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|solutionrelative:eternamvc\\models\\portfoliomodels\\portfolio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|c:\\users\\asus\\desktop\\eternamvc\\eternamvc\\models\\portfoliomodels\\categoryportfolio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -61,6 +53,14 @@
     {
       "AbsoluteMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|c:\\users\\asus\\desktop\\eternamvc\\eternamvc\\models\\slidermodels\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|solutionrelative:eternamvc\\models\\slidermodels\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|c:\\users\\asus\\desktop\\eternamvc\\eternamvc\\migrations\\20250817222759_initial2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|solutionrelative:eternamvc\\migrations\\20250817222759_initial2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|c:\\users\\asus\\desktop\\eternamvc\\eternamvc\\migrations\\20250817222707_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{980CD103-DF29-4CDF-9AD6-FE2D3272D171}|EternaMvc\\EternaMvc.csproj|solutionrelative:eternamvc\\migrations\\20250817222707_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -70,32 +70,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Views\\Portfolio\\Index.cshtml",
-              "RelativeDocumentMoniker": "EternaMvc\\Views\\Portfolio\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Views\\Portfolio\\Index.cshtml",
-              "RelativeToolTip": "EternaMvc\\Views\\Portfolio\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAbAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Views\\Portfolio\\Detail.cshtml",
+              "RelativeDocumentMoniker": "EternaMvc\\Views\\Portfolio\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Views\\Portfolio\\Detail.cshtml",
+              "RelativeToolTip": "EternaMvc\\Views\\Portfolio\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-17T23:00:15.471Z",
+              "WhenOpened": "2025-08-18T18:01:02.768Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "PortfolioVM.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\ViewModels\\PortfolioVM.cs",
-              "RelativeDocumentMoniker": "EternaMvc\\ViewModels\\PortfolioVM.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\ViewModels\\PortfolioVM.cs",
-              "RelativeToolTip": "EternaMvc\\ViewModels\\PortfolioVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Program.cs",
+              "RelativeDocumentMoniker": "EternaMvc\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Program.cs",
+              "RelativeToolTip": "EternaMvc\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-17T22:56:57.921Z",
+              "WhenOpened": "2025-08-17T22:03:41.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "EternaMvc\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "EternaMvc\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAjwBIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T22:20:52.032Z",
               "EditorCaption": ""
             },
             {
@@ -106,14 +119,27 @@
               "RelativeDocumentMoniker": "EternaMvc\\Controllers\\PortfolioController.cs",
               "ToolTip": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Controllers\\PortfolioController.cs",
               "RelativeToolTip": "EternaMvc\\Controllers\\PortfolioController.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAQwB4AAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwCQAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-17T22:53:43.965Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Views\\Portfolio\\Index.cshtml",
+              "RelativeDocumentMoniker": "EternaMvc\\Views\\Portfolio\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Views\\Portfolio\\Index.cshtml",
+              "RelativeToolTip": "EternaMvc\\Views\\Portfolio\\Index.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwDEAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-17T23:00:15.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "EternaMvc\\Views\\Home\\Index.cshtml",
@@ -126,59 +152,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\appsettings.json",
-              "RelativeDocumentMoniker": "EternaMvc\\appsettings.json",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\appsettings.json",
-              "RelativeToolTip": "EternaMvc\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-17T22:25:31.292Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "EternaDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\appDbContext\\EternaDbContext.cs",
-              "RelativeDocumentMoniker": "EternaMvc\\appDbContext\\EternaDbContext.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\appDbContext\\EternaDbContext.cs",
-              "RelativeToolTip": "EternaMvc\\appDbContext\\EternaDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA4AAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "PortfolioVM.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\ViewModels\\PortfolioVM.cs",
+              "RelativeDocumentMoniker": "EternaMvc\\ViewModels\\PortfolioVM.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\ViewModels\\PortfolioVM.cs",
+              "RelativeToolTip": "EternaMvc\\ViewModels\\PortfolioVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-17T22:04:49.868Z",
+              "WhenOpened": "2025-08-17T22:56:57.921Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Program.cs",
-              "RelativeDocumentMoniker": "EternaMvc\\Program.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Program.cs",
-              "RelativeToolTip": "EternaMvc\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-17T22:03:41.225Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "EternaMvc\\Views\\Shared\\_Layout.cshtml",
               "ToolTip": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "EternaMvc\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAADYAAAAAAAAAAAAAAEsAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-08-17T22:39:31.222Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "20250817222759_initial2.cs",
               "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Migrations\\20250817222759_initial2.cs",
               "RelativeDocumentMoniker": "EternaMvc\\Migrations\\20250817222759_initial2.cs",
@@ -186,25 +186,35 @@
               "RelativeToolTip": "EternaMvc\\Migrations\\20250817222759_initial2.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-17T22:27:59.746Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-17T22:27:59.746Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "EternaMvc\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "EternaMvc\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "EternaDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\appDbContext\\EternaDbContext.cs",
+              "RelativeDocumentMoniker": "EternaMvc\\appDbContext\\EternaDbContext.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\appDbContext\\EternaDbContext.cs",
+              "RelativeToolTip": "EternaMvc\\appDbContext\\EternaDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-17T22:20:52.032Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-17T22:04:49.868Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\appsettings.json",
+              "RelativeDocumentMoniker": "EternaMvc\\appsettings.json",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\appsettings.json",
+              "RelativeToolTip": "EternaMvc\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-17T22:25:31.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "20250817222707_initial.cs",
               "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Migrations\\20250817222707_initial.cs",
               "RelativeDocumentMoniker": "EternaMvc\\Migrations\\20250817222707_initial.cs",
@@ -217,20 +227,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Portfolio.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Models\\PortfolioModels\\Portfolio.cs",
-              "RelativeDocumentMoniker": "EternaMvc\\Models\\PortfolioModels\\Portfolio.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Models\\PortfolioModels\\Portfolio.cs",
-              "RelativeToolTip": "EternaMvc\\Models\\PortfolioModels\\Portfolio.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-17T22:13:07.736Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 10,
               "Title": "CategoryPortfolio.cs",
               "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Models\\PortfolioModels\\CategoryPortfolio.cs",
               "RelativeDocumentMoniker": "EternaMvc\\Models\\PortfolioModels\\CategoryPortfolio.cs",
@@ -243,7 +240,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 11,
               "Title": "Category.cs",
               "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Models\\PortfolioModels\\Category.cs",
               "RelativeDocumentMoniker": "EternaMvc\\Models\\PortfolioModels\\Category.cs",
@@ -256,7 +253,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 12,
               "Title": "Slider.cs",
               "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\EternaMvc\\EternaMvc\\Models\\SliderModels\\Slider.cs",
               "RelativeDocumentMoniker": "EternaMvc\\Models\\SliderModels\\Slider.cs",
@@ -264,8 +261,7 @@
               "RelativeToolTip": "EternaMvc\\Models\\SliderModels\\Slider.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-17T22:09:47.489Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-17T22:09:47.489Z"
             }
           ]
         }
